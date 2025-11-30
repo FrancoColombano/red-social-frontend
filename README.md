@@ -49,16 +49,6 @@ cd unahur-antisocial-net
 npm install
 ```
 
-3. **Configurar variables de entorno**
-
-Crea un archivo `.env` en la raíz del proyecto con la URL de tu backend:
-
-```env
-REACT_APP_API_URL=http://localhost:3000/api
-```
-
-Ajusta la URL según la configuración de tu backend.
-
 ### Ejecución
 
 1. **Asegúrate de que el backend está corriendo**
@@ -68,7 +58,7 @@ Verifica que la API esté activa en el puerto configurado (por defecto: `http://
 2. **Iniciar la aplicación**
 
 ```bash
-npm start
+npm run dev
 ```
 
 3. **Acceder a la aplicación**
